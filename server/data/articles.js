@@ -1,0 +1,111 @@
+// Articole demo pentru secțiunea Noutăți. Textele sunt rezumate scurte, de înlocuit cu conținutul oficial.
+export const articles = [
+  {
+    slug: 'retrograde-nibiru-costinesti-final-august-2026',
+    title: 'Retrograde închide vara la NIBIRU Costinești, la final de august',
+    category: 'News',
+    date: '2026-08-20',
+    excerpt: 'Ultimul weekend din august aparține hip-hop-ului și R&B-ului anilor 2000.',
+    palette: ['#ffbe0b', '#fb5607', '#3a0ca3'],
+    body: [
+      'Retrograde Festival a încheiat sezonul NIBIRU cu trei seri dedicate hip-hop-ului și R&B-ului clasic, cu Timbaland, Eve, Fat Joe, Keri Hilson și Busta Rhymes pe scena NIBIRU Arena.',
+      'Alături de invitații internaționali au urcat pe scenă și nume grele ale scenei locale: La Familia, Puya și Alex Velea.',
+      'Ediția 2027 are loc între 27 și 29 august, iar biletele sunt deja disponibile în pre-sale, cu posibilitate de plată în rate.',
+    ],
+  },
+  {
+    slug: 'ursus-la-nibiru-seri-lungi-bere-rece-concerte',
+    title: 'URSUS la NIBIRU: seri lungi, bere rece și concerte',
+    category: 'News',
+    date: '2026-07-28',
+    excerpt: 'Berăria NIBIRU, powered by URSUS, a devenit unul dintre cele mai iubite locuri din stațiune.',
+    palette: ['#ffcf4a', '#ff7a1a', '#7a1f00'],
+    body: [
+      'Cu peste 1.000 de locuri la mese, Berăria NIBIRU a găzduit concerte aproape în fiecare seară a sezonului.',
+      'Pentru 2027, programul se extinde cu și mai multe seri de concert și rezervări de masă direct online.',
+    ],
+  },
+  {
+    slug: 'nibiru-guinness-world-records-largest-serving-chicken-wings',
+    title: 'NIBIRU intră în Guinness World Records cu cea mai mare porție de aripioare',
+    category: 'News',
+    date: '2026-08-12',
+    excerpt: '425 kg de aripioare servite într-o singură porție — un record mondial stabilit pe Promenadă.',
+    palette: ['#ff5f6d', '#ffc371', '#5a1240'],
+    body: [
+      'În august 2026, Promenada NIBIRU a găzduit o tentativă de record mondial: cea mai mare porție de aripioare de pui servită vreodată.',
+      'Cu 425 kg servite, recordul a fost validat oficial de Guinness World Records, iar vizitatorii au putut gusta din porția record.',
+    ],
+  },
+  {
+    slug: 'fun-becomes-accessible-nibiru-promenade-offers-a-variety-of-free-experiences-for-just-25-lei-a-voucher-for-consumption',
+    title: 'Distracția devine accesibilă: experiențe gratuite pe Promenadă pentru un voucher de 25 lei',
+    category: 'Misc',
+    date: '2026-07-05',
+    excerpt: 'Accesul pe Promenadă cu consumație minimă de 25 lei include concerte, spectacole și activități.',
+    palette: ['#3df5c2', '#2f8bff', '#40129b'],
+    body: [
+      'Promenada NIBIRU a funcționat în 2026 pe baza unui voucher de consumație de 25 lei, care include acces la concertele de pe Center Stage, spectacolele de stradă și o mulțime de activități.',
+      'Pentru sezonul 2027, accesul se face pe bază de bilet de la 10 lei/zi, cu prețuri care cresc pe măsură ce se apropie vara.',
+    ],
+  },
+  {
+    slug: 'nibiru-brings-immersive-shows-to-the-romanian-riviera',
+    title: 'NIBIRU aduce spectacole imersive pe litoralul românesc',
+    category: 'News',
+    date: '2026-06-30',
+    excerpt: 'Nopți tematice, proiecții MINA și spectacole de circ contemporan în fiecare seară.',
+    palette: ['#ff9ad5', '#c86bfa', '#3a1c71'],
+    body: [
+      'De la Circus of Wonders la Neon Asia și Velvet Cabaret, fiecare zi a săptămânii are propria temă pe Promenadă.',
+      'Proiecțiile MINA și Planets Museum transformă stațiunea într-o experiență vizuală completă după apus.',
+    ],
+  },
+  {
+    slug: 'cum-arat-o-sear-de-vacan-n-familie-la-nibiru',
+    title: 'Cum arată o seară de vacanță în familie la NIBIRU',
+    category: 'Guidelines',
+    date: '2026-07-14',
+    excerpt: 'Hype Play pentru cei mici, cină pe Promenadă și un concert la final — ghidul complet.',
+    palette: ['#ffd23f', '#ff6b35', '#9b1d64'],
+    body: [
+      'Începe seara la Hype Play, cel mai mare loc de joacă de pe litoral, apoi alege unul dintre cele peste 30 de restaurante de pe Promenadă.',
+      'După cină, prinde concertul de pe Center Stage sau fă o tură cu roata gigant. Copiii sub 5 ani au acces gratuit.',
+    ],
+  },
+  {
+    slug: 'nibiru-i-beach-please-atrag-peste-un-sfert-din-turi-tii-str-ini-nregistra-i-n-constan-a',
+    title: 'NIBIRU și Beach, Please! atrag peste un sfert din turiștii străini înregistrați în Constanța',
+    category: 'News',
+    date: '2026-09-10',
+    excerpt: 'Impactul economic al primului sezon NIBIRU, în cifre.',
+    palette: ['#00e5ff', '#ff00a8', '#1a0033'],
+    body: [
+      'Primul sezon NIBIRU a adus 2,6 milioane de vizite în ecosistem, inclusiv Beach, Please!, și un impact estimat de aproximativ 400 de milioane de euro în județul Constanța.',
+      'O parte importantă a vizitatorilor au venit din afara țării, iar pentru 2027 organizatorii se așteaptă la o creștere a turismului internațional.',
+    ],
+  },
+  {
+    slug: 'jeon-somi-and-xenith-join-taemin-at-k-pop-days-nibiru',
+    title: 'Jeon Somi și XENITH se alătură lui Taemin la K-Pop Days NIBIRU',
+    category: 'Line-up',
+    date: '2026-06-18',
+    excerpt: 'Line-up-ul K-Pop Days se completează cu două nume mult așteptate.',
+    palette: ['#ff70a6', '#ffd670', '#7c3aed'],
+    body: [
+      'K-Pop Days 2026 a anunțat noi artiști: Jeon Somi și XENITH vor urca pe scenă alături de headliner-ul Taemin.',
+      'Ediția 2027 are loc între 6 și 8 august, iar biletele se pot cumpăra deja în rate.',
+    ],
+  },
+  {
+    slug: 'mina-and-noriel-join-the-nibiru-universe',
+    title: 'MINA și Noriel se alătură universului NIBIRU',
+    category: 'News',
+    date: '2026-06-10',
+    excerpt: 'Proiecții imersive și un magazin Noriel pentru cei mici, direct pe Promenadă.',
+    palette: ['#f7b733', '#fc4a1a', '#4a0d2e'],
+    body: [
+      'Promenada NIBIRU primește doi parteneri noi: MINA, cu proiecții imersive pe fațadele stațiunii, și Noriel, cu un magazin dedicat copiilor.',
+    ],
+  },
+];
